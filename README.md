@@ -1,10 +1,10 @@
 <div align="center">
 
-# Learning Localized Visual Representations from Radiology Reports for Chest X-ray Vision–Language Models
+# Learning Entity-Informed Token Weights for Local Vision-Language Pretraining in Chest X-rays
 
-[![Paper](https://img.shields.io/badge/Paper-arXiv-blue.svg)](#-citation)   
-[![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg)](https://arxiv.org/abs/2611.35399)   
-[![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-Hugging%20Face-yellow)](https://huggingface.co/MK-runner/CheXLoc)   
+[![Paper](https://img.shields.io/badge/Paper-arXiv-blue.svg)](#-citation) &nbsp;
+[![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2611.35399) &nbsp;
+[![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-Hugging%20Face-yellow)](https://huggingface.co/MK-runner/CheXLoc) &nbsp;
 [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/mk-runner/CheXLoc)
 
 </div>
