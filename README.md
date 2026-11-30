@@ -393,11 +393,14 @@ python main_classification_segmentation.py
 If you use CheXLoc, its pretrained models, generated reports, or evaluation code, please cite:
 
 ```bibtex
-@article{CheXLoc,
-  author  = {Liu, Kang and ...},
-  title   = {Learning localized visual representations from radiology reports for chest X-ray vision--language models},
-  journal = {arXiv},
-  year    = {2026}
+@misc{2026-chexloc,
+      title={Learning Entity-Informed Token Weights for Local Vision-Language Pretraining in Chest X-rays}, 
+      author={Kang Liu and Zhuoqi Ma and Kun Xie and Yunan Li and Ruyi Liu and Ronghan Li and Guang Jia and Qiguang Miao},
+      year={2026},
+      eprint={2611.35399},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2611.35399}, 
 }
 ```
 
