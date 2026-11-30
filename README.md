@@ -3,7 +3,7 @@
 # Learning Localized Visual Representations from Radiology Reports for Chest X-ray Vision–Language Models
 
 [![Paper](https://img.shields.io/badge/Paper-arXiv-blue.svg)](#-citation)   
-[![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg)](https://github.com/mk-runner/CheXLoc)   
+[![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg)](https://arxiv.org/abs/2611.35399)   
 [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-Hugging%20Face-yellow)](https://huggingface.co/MK-runner/CheXLoc)   
 [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/mk-runner/CheXLoc)
 
