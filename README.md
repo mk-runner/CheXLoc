@@ -7,6 +7,8 @@
 [![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97-Hugging%20Face-yellow)](https://huggingface.co/MK-runner/CheXLoc) &nbsp;
 [![Code](https://img.shields.io/badge/Code-GitHub-black.svg)](https://github.com/mk-runner/CheXLoc)
 
+<img src="chexloc.png" alt="Framework Overview" width="100%">
+
 </div>
 
 ---
